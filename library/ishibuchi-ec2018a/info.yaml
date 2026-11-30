@@ -1,0 +1,142 @@
+abstract: <jats:p>The hypervolume indicator has frequently been used for comparing
+  evolutionary multi-objective optimization (EMO) algorithms. A reference point is
+  needed for hypervolume calculation. However, its specification has not been discussed
+  in detail from a viewpoint of fair performance comparison. A slightly worse point
+  than the nadir point is usually used for hypervolume calculation in the EMO community.
+  In this paper, we propose a reference point specification method for fair performance
+  comparison of EMO algorithms. First, we discuss the relation between the reference
+  point specification and the optimal distribution of solutions for hypervolume maximization.
+  It is demonstrated that the optimal distribution of solutions strongly depends on
+  the location of the reference point when a multi-objective problem has an inverted
+  triangular Pareto front. Next, we propose a reference point specification method
+  based on theoretical discussions on the optimal distribution of solutions. The basic
+  idea is to specify the reference point so that a set of well-distributed solutions
+  over the entire linear Pareto front has a large hypervolume and all solutions in
+  such a solution set have similar hypervolume contributions. Then, we examine whether
+  the proposed method can appropriately specify the reference point through computational
+  experiments on various test problems. Finally, we examine the usefulness of the
+  proposed method in a hypervolume-based EMO algorithm. Our discussions and experimental
+  results clearly show that a slightly worse point than the nadir point is not always
+  appropriate for performance comparison of EMO algorithms.</jats:p>
+author: Ishibuchi, Hisao and Imada, Ryo and Setoguchi, Yu and Nojima, Yusuke
+author_list:
+- affiliation:
+  - name: Shenzhen Key Laboratory of Computational Intelligence, Department of Computer
+      Science and Engineering, Southern University of Science and Technology, Shenzhen,
+      518005, China
+  family: Ishibuchi
+  given: Hisao
+- affiliation:
+  - name: Department of Computer Science and Intelligent Systems, Osaka Prefecture
+      University, Sakai, 5998531, Japan
+  family: Imada
+  given: Ryo
+- affiliation:
+  - name: Department of Computer Science and Intelligent Systems, Osaka Prefecture
+      University, Sakai, 5998531, Japan
+  family: Setoguchi
+  given: Yu
+- affiliation:
+  - name: Department of Computer Science and Intelligent Systems, Osaka Prefecture
+      University, Sakai, 5998531, Japan
+  family: Nojima
+  given: Yusuke
+citations:
+- doi: 10.1109/TEVC.2014.2339823
+- author: Auger A.
+  first-page: 425:75
+  journal-title: Theoretical Computer Science
+  year: '2012'
+- doi: 10.1162/EVCO_a_00009
+- doi: 10.1145/2908812.2908949
+- doi: 10.1016/j.ejor.2006.08.008
+- author: Bringmann K.
+  doi: 10.1145/2576768.2598276
+  first-page: '589'
+  journal-title: Proceedings of the 2014 Genetic and Evolutionary Computation Conference
+    (GECCO)
+  year: '2014'
+- doi: 10.1007/978-3-642-17298-4_2
+- doi: 10.1109/TEVC.2016.2622301
+- author: Deb K.
+  first-page: '825'
+  journal-title: 2002 IEEE Congress on Evolutionary Computation
+  year: '2002'
+- author: Emmerich M.
+  first-page: '62'
+  journal-title: 2005 International Conference on Evolutionary Multi-Criterion Optimization
+  year: '2005'
+- doi: 10.1007/978-3-540-75514-2_11
+- author: Emmerich M.
+  first-page: '111'
+  journal-title: 2013 International Conference on Evolutionary Multi-Criterion Optimization
+  year: '2013'
+- author: Emmerich M.
+  first-page: 16:532
+  journal-title: Procedia Technology
+  year: '2014'
+- doi: 10.1162/EVCO_a_00126
+- doi: 10.1145/2739480.2754812
+- doi: 10.1162/EVCO_a_00188
+- doi: 10.1109/TEVC.2005.861417
+- doi: 10.1109/TEVC.2014.2315442
+- doi: 10.1145/3040718.3040730
+- doi: 10.1145/3071178.3071264
+- doi: 10.1109/TEVC.2017.2776226
+- author: Ishibuchi H.
+  first-page: '3850'
+  journal-title: 2014 IEEE International Conference on Systems, Man, and Cybernetics
+  year: '2014'
+- doi: 10.1109/CEC.2016.7743917
+- doi: 10.1109/TEVC.2016.2587749
+- doi: 10.1109/TEVC.2013.2281534
+- doi: 10.1109/CEC.2003.1299401
+- doi: 10.1162/EVCO_a_00157
+- doi: 10.1109/TEVC.2014.2373386
+- doi: 10.1109/TEVC.2016.2639360
+- author: Sato H
+  doi: 10.1145/2576768.2598297
+  first-page: '645'
+  journal-title: 2014 Genetic and Evolutionary Computation Conference (GECCO)
+  year: '2014'
+- doi: 10.1109/TEVC.2015.2459718
+- author: Shukla P. K.
+  doi: 10.1145/2576768.2598348
+  first-page: '1415'
+  journal-title: Proceedings of the 2014 Genetic and Evolutionary Computation Conference
+    (GECCO)
+  year: '2014'
+- author: Tanabe R.
+  first-page: 5:19597
+  journal-title: IEEE Access
+  year: '2017'
+- doi: 10.1007/978-3-540-70928-2_56
+- doi: 10.1109/TEVC.2015.2420112
+- doi: 10.1109/TEVC.2015.2443001
+- doi: 10.1109/TEVC.2007.892759
+- doi: 10.1109/TEVC.2016.2600642
+- doi: 10.1007/978-3-540-70928-2_64
+- author: Zitzler E.
+  first-page: '292'
+  journal-title: 5th International Conference on Parallel Problem Solving from Nature
+  year: '1998'
+- doi: 10.1109/4235.797969
+- doi: 10.1109/TEVC.2003.810758
+doc_url: https://www.mitpressjournals.org/doi/pdf/10.1162/evco_a_00226
+doi: 10.1162/evco_a_00226
+files: []
+issue: '3'
+journal: Evolutionary Computation
+language: en
+month: 9
+pages: 411--440
+papis_id: 7e491aebe1bc305524b03f74fa64caf8
+publisher: MIT Press
+ref: ishibuchi-ec2018a
+time-added: 2026-11-30-12:40:20
+title: How to Specify a Reference Point in Hypervolume Calculation for Fair Performance
+  Comparison
+type: article
+url: https://doi.org/10.1162/evco_a_00226
+volume: '26'
+year: 2018
