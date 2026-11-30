@@ -1,0 +1,41 @@
+abstract: In reinforcement learning from human feedback, it is common to optimize
+  against a reward model trained to predict human preferences. Because the reward
+  model is an imperfect proxy, optimizing its value too much can hinder ground truth
+  performance, in accordance with Goodhart’s law. This effect has been frequently
+  observed, but not carefully measured due to the expense of collecting human preference
+  data. In this work, we use a synthetic setup in which a fixed “gold-standard” reward
+  model plays the role of humans, providing labels used to train a proxy reward model.
+  We study how the gold reward model score changes as we optimize against the proxy
+  reward model using either reinforcement learning or best-of-$n$ sampling. We find
+  that this relationship follows a different functional form depending on the method
+  of optimization, and that in both cases its coefficients scale smoothly with the
+  number of reward model parameters. We also study the effect on this relationship
+  of the size of the reward model dataset, the number of reward model and policy parameters,
+  and the coefficient of the KL penalty added to the reward in the reinforcement learning
+  setup. We explore the implications of these empirical results for theoretical considerations
+  in AI alignment.
+author: Gao, Leo and Schulman, John and Hilton, Jacob
+author_list:
+- family: Gao
+  given: Leo
+- family: Schulman
+  given: John
+- family: Hilton
+  given: Jacob
+booktitle: Proceedings of the 40th International Conference on Machine Learning
+editor: Krause, Andreas and Brunskill, Emma and Cho, Kyunghyun and Engelhardt, Barbara
+  and Sabato, Sivan and Scarlett, Jonathan
+files: []
+month: 23--29 Jul
+pages: 10835--10866
+papis_id: ac35dec96f846ebddea726f75d763fcf
+pdf: https://proceedings.mlr.press/v202/gao23h/gao23h.pdf
+publisher: PMLR
+ref: gao-icml2023a
+series: Proceedings of Machine Learning Research
+time-added: 2026-11-30-12:59:10
+title: Scaling Laws for Reward Model Overoptimization
+type: inproceedings
+url: https://proceedings.mlr.press/v202/gao23h.html
+volume: '202'
+year: '2023'

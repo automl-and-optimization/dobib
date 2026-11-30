@@ -724,6 +724,21 @@
   year = {2026},
 }
 
+@inproceedings{gao-icml2023a,
+  abstract = {In reinforcement learning from human feedback, it is common to optimize against a reward model trained to predict human preferences. Because the reward model is an imperfect proxy, optimizing its value too much can hinder ground truth performance, in accordance with Goodhart’s law. This effect has been frequently observed, but not carefully measured due to the expense of collecting human preference data. In this work, we use a synthetic setup in which a fixed \textquotedblleft gold-standard\textquotedblright  reward model plays the role of humans, providing labels used to train a proxy reward model. We study how the gold reward model score changes as we optimize against the proxy reward model using either reinforcement learning or best-of-\textdollar n\textdollar  sampling. We find that this relationship follows a different functional form depending on the method of optimization, and that in both cases its coefficients scale smoothly with the number of reward model parameters. We also study the effect on this relationship of the size of the reward model dataset, the number of reward model and policy parameters, and the coefficient of the KL penalty added to the reward in the reinforcement learning setup. We explore the implications of these empirical results for theoretical considerations in AI alignment.},
+  author = {Gao, Leo and Schulman, John and Hilton, Jacob},
+  booktitle = {Proceedings of the 40th International Conference on Machine Learning},
+  editor = {Krause, Andreas and Brunskill, Emma and Cho, Kyunghyun and Engelhardt, Barbara and Sabato, Sivan and Scarlett, Jonathan},
+  pages = {10835--10866},
+  pdf = {https://proceedings.mlr.press/v202/gao23h/gao23h.pdf},
+  publisher = {PMLR},
+  series = {Proceedings of Machine Learning Research},
+  title = {Scaling Laws for Reward Model Overoptimization},
+  url = {https://proceedings.mlr.press/v202/gao23h.html},
+  volume = {202},
+  year = {2023},
+}
+
 @inproceedings{gardner-dsaa2019a,
   author = {Gardner, Steven and Golovidov, Oleg and Griffin, Joshua and Koch, Patrick and Thompson, Wayne and Wujek, Brett and Xu, Yan},
   booktitle = {2019 IEEE International Conference on Data Science and Advanced Analytics (DSAA)},
