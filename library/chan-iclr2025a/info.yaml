@@ -1,0 +1,40 @@
+author: Chan, Jun Shern and Chowdhury, Neil and Jaffe, Oliver and Aung, James and
+  Sherburn, Dane and Mays, Evan and Starace, Giulio and Liu, Kevin and Maksin, Leon
+  and Patwardhan, Tejal and Madry, Aleksander and Weng, Lilian
+author_list:
+- family: Chan
+  given: Jun Shern
+- family: Chowdhury
+  given: Neil
+- family: Jaffe
+  given: Oliver
+- family: Aung
+  given: James
+- family: Sherburn
+  given: Dane
+- family: Mays
+  given: Evan
+- family: Starace
+  given: Giulio
+- family: Liu
+  given: Kevin
+- family: Maksin
+  given: Leon
+- family: Patwardhan
+  given: Tejal
+- family: Madry
+  given: Aleksander
+- family: Weng
+  given: Lilian
+booktitle: International Conference on Learning Representations
+editor: Y. Yue and A. Garg and N. Peng and F. Sha and R. Yu
+files: []
+pages: 50466--50494
+papis_id: 29a055296ed475b75e5585b1cff2f183
+ref: chan-iclr2025a
+time-added: 2026-11-30-13:00:14
+title: 'MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering'
+type: inproceedings
+url: https://proceedings.iclr.cc/paper_files/paper/2025/file/7e3767db483c942b883eb4f8cfb74e31-Paper-Conference.pdf
+volume: '2025'
+year: '2025'
