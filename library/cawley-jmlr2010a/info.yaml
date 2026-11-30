@@ -1,0 +1,19 @@
+author: Cawley, Gavin C. and Talbot, Nicola L. C.
+author_list:
+- family: Cawley
+  given: Gavin C.
+- family: Talbot
+  given: Nicola L. C.
+files: []
+journal: Journal of Machine Learning Research
+number: '70'
+pages: 2079--2107
+papis_id: 1fba3c8d010acff318516896fb3db279
+ref: cawley-jmlr2010a
+time-added: 2026-11-30-12:58:35
+title: On Over-fitting in Model Selection and Subsequent Selection Bias in Performance
+  Evaluation
+type: article
+url: http://jmlr.org/papers/v11/cawley10a.html
+volume: '11'
+year: '2010'
