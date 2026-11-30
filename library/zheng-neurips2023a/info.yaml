@@ -1,0 +1,44 @@
+author: Zheng, Lianmin and Chiang, Wei-Lin and Sheng, Ying and Zhuang, Siyuan and
+  Wu, Zhanghao and Zhuang, Yonghao and Lin, Zi and Li, Zhuohan and Li, Dacheng and
+  Xing, Eric and Zhang, Hao and Gonzalez, Joseph and Stoica, Ion
+author_list:
+- family: Zheng
+  given: Lianmin
+- family: Chiang
+  given: Wei-Lin
+- family: Sheng
+  given: Ying
+- family: Zhuang
+  given: Siyuan
+- family: Wu
+  given: Zhanghao
+- family: Zhuang
+  given: Yonghao
+- family: Lin
+  given: Zi
+- family: Li
+  given: Zhuohan
+- family: Li
+  given: Dacheng
+- family: Xing
+  given: Eric
+- family: Zhang
+  given: Hao
+- family: Gonzalez
+  given: Joseph
+- family: Stoica
+  given: Ion
+booktitle: Advances in Neural Information Processing Systems
+doi: 10.52202/075280-2020
+editor: A. Oh and T. Naumann and A. Globerson and K. Saenko and M. Hardt and S. Levine
+files: []
+pages: 46595--46623
+papis_id: ab81e208022bda8966f1cb0f0ca0c9fd
+publisher: Curran Associates, Inc.
+ref: zheng-neurips2023a
+time-added: 2026-11-30-12:59:52
+title: Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena
+type: inproceedings
+url: https://proceedings.neurips.cc/paper_files/paper/2023/file/91f18a1287b398d378ef22505bf41832-Paper-Datasets_and_Benchmarks.pdf
+volume: '36'
+year: '2023'
