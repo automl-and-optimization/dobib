@@ -47,6 +47,13 @@ harsanyi-ier1963a:
   # Author haziza all in upper-case
   # author: "Oquab, Maxime and Darcet, Timoth{\'e}e and Moutakanni, Th{\'e}o and Vo, Huy V. and Szafraniec, Marc and Khalidov, Vasil and Fernandez, Pierre and Haziza, Daniel and Massa, Francisco and El-Nouby, Alaaeldin and Assran, Mahmoud and Ballas, Nicolas and Galuba, Wojciech and Howes, Russell and Huang, Po-Yao and Li, Shang-Wen and Misra, Ishan and Rabbat, Michael and Sharma, Vasu and Synnaeve, Gabriel and Xu, Hu and Jegou, Herve and Mairal, Julien and Labatut, Patrick and Joulin, Armand and Bojanowski, Piotr"
 
+ponweiser-ppsn2008a:
+  # The title contains real math-mode LaTeX ($\mathcal{S}$), but the exporter
+  # escapes title as plain text, turning the literal "$" and "\" into
+  # \textdollar / \textbackslash. Same failure as rundel-icml2026a below;
+  # library/ponweiser-ppsn2008a/info.yaml already has the correct source text.
+  title: "Multiobjective Optimization on a Limited Budget of Evaluations Using Model-Assisted $\\mathcal{S}$ -Metric Selection"
+
 qu-icml2026a:
   # for whatever reasen the first author's name was all in upper cases
   author: "Qu, Jingang and Holzm{\"u}ller, David and Varoquaux, Ga{\"e}l and Le Morvan, Marine"
