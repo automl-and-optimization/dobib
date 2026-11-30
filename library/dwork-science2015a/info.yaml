@@ -1,0 +1,163 @@
+abstract: "<jats:title>Testing hypotheses privately</jats:title>\n                  <jats:p>\n
+  \                   Large data sets offer a vast scope for testing already-formulated
+  ideas and exploring new ones. Unfortunately, researchers who attempt to do both
+  on the same data set run the risk of making false discoveries, even when testing
+  and exploration are carried out on distinct subsets of data. Based on ideas drawn
+  from differential privacy, Dwork\n                    <jats:italic>et al.</jats:italic>\n
+  \                   now provide a theoretical solution. Ideas are tested against
+  aggregate information, whereas individual data set components remain confidential.
+  Preserving that privacy also preserves statistical inference validity.\n                  </jats:p>\n
+  \                 <jats:p>\n                    <jats:italic>Science</jats:italic>\n
+  \                   , this issue p.\n                    <jats:related-article xmlns:xlink=\"http://www.w3.org/1999/xlink\"
+  ext-link-type=\"doi\" issue=\"6248\" page=\"636\" related-article-type=\"in-this-issue\"
+  vol=\"349\" xlink:href=\"10.1126/science.aaa9375\">636</jats:related-article>\n
+  \                 </jats:p>"
+author: Dwork, Cynthia and Feldman, Vitaly and Hardt, Moritz and Pitassi, Toniann
+  and Reingold, Omer and Roth, Aaron
+author_list:
+- affiliation:
+  - name: Microsoft Research, Mountain View, CA 94043, USA.
+  family: Dwork
+  given: Cynthia
+- affiliation:
+  - name: IBM Almaden Research Center, San Jose, CA 95120, USA.
+  family: Feldman
+  given: Vitaly
+- affiliation:
+  - name: Google Research, Mountain View, CA 94043, USA.
+  family: Hardt
+  given: Moritz
+- affiliation:
+  - name: Department of Computer Science, University of Toronto, Toronto, Ontario
+      M5S 3G4, Canada.
+  family: Pitassi
+  given: Toniann
+- affiliation:
+  - name: Samsung Research America, Mountain View, CA 94043, USA.
+  family: Reingold
+  given: Omer
+- affiliation:
+  - name: Department of Computer and Information Science, University of Pennsylvania,
+      Philadelphia, PA 19104, USA.
+  family: Roth
+  given: Aaron
+citations:
+- article-title: Controlling the false discovery rate – a practical and powerful approach
+    to multiple testing
+  author: Benjamini Y.
+  doi: 10.1111/j.2517-6161.1995.tb02031.x
+  first-page: '289'
+  journal-title: J. R. Stat. Soc. B
+  unstructured: Benjamini Y., Hochberg Y., Controlling the false discovery rate –
+    a practical and powerful approach to multiple testing. J. R. Stat. Soc. B 57,
+    289–300 (1995).
+  volume: '57'
+  year: '1995'
+- doi: 10.1371/journal.pmed.0020124
+- doi: 10.1177/0956797611417632
+- article-title: The statistical crisis in science
+  author: Gelman A.
+  first-page: '460'
+  journal-title: Am. Stat.
+  unstructured: Gelman A., Loken E., The statistical crisis in science. Am. Stat.
+    102, 460 (2014).
+  volume: '102'
+  year: '2014'
+- doi: 10.1007/978-0-387-84858-7
+  unstructured: 'T. Hastie R. Tibshirani J. H. Friedman The Elements of Statistical
+    Learning: Data Mining Inference and Prediction (Springer Series in Statistics
+    Springer New York ed. 2 2009).'
+- doi: 10.1111/j.1467-9868.2007.00643.x
+- doi: 10.1109/TCBB.2010.105
+- unstructured: A. Javanmard A. Montanari On online control of false discovery rate.
+    http://arxiv.org/abs/1502.06197 (2015).
+- unstructured: C. Chambers M. Munafo “Trust in science would be improved by study
+    pre-registration ” Guardian US 5 June 2013; www.theguardian.com/science/blog/2013/jun/05/trust-in-science-study-pre-registration.
+- article-title: Overfitting in making comparisons between variable selection methods
+  author: Reunanen J.
+  first-page: '1371'
+  journal-title: J. Mach. Learn. Res.
+  unstructured: Reunanen J., Overfitting in making comparisons between variable selection
+    methods. J. Mach. Learn. Res. 3, 1371–1382 (2003).
+  volume: '3'
+  year: '2003'
+- doi: 10.1137/1.9781611972788.54
+  unstructured: R. B. Rao G. Fung “On the dangers of cross-validation. An experimental
+    evaluation ” in Proceedings of the SIAM International Conference on Data Mining
+    2008 (Society for Industrial and Applied Mathematics Philadelphia PA 2008) pp.
+    588–596.
+- article-title: On over-fitting in model selection and subsequent selection bias
+    in performance evaluation
+  author: Cawley G. C.
+  first-page: '2079'
+  journal-title: J. Mach. Learn. Res.
+  unstructured: Cawley G. C., Talbot N. L. C., On over-fitting in model selection
+    and subsequent selection bias in performance evaluation. J. Mach. Learn. Res.
+    11, 2079–2107 (2010).
+  volume: '11'
+  year: '2010'
+- doi: 10.1007/11681878_14
+  unstructured: C. Dwork F. McSherry K. Nissim A. Smith “Calibrating noise to sensitivity
+    in private data analysis ” in Theory of Cryptography (Lecture Notes in Computer
+    Science Series Springer Berlin 2006) pp. 265–284.
+- article-title: Stability and generalization
+  author: Bousquet O.
+  first-page: '499'
+  journal-title: J. Mach. Learn. Res.
+  unstructured: Bousquet O., Elisseeff A., Stability and generalization. J. Mach.
+    Learn. Res. 2, 499–526 (2002).
+  volume: '2'
+  year: '2002'
+- doi: 10.1038/nature02341
+- article-title: Learnability, stability and uniform convergence
+  author: Shalev-Shwartz S.
+  first-page: '2635'
+  journal-title: J. Mach. Learn. Res.
+  unstructured: Shalev-Shwartz S., Shamir O., Srebro N., Sridharan K., Learnability,
+    stability and uniform convergence. J. Mach. Learn. Res. 11, 2635–2670 (2010).
+  volume: '11'
+  year: '2010'
+- article-title: A note on screening regression equations
+  author: Freedman D. A.
+  doi: 10.1080/00031305.1983.10482729
+  first-page: '152'
+  journal-title: Am. Stat.
+  unstructured: Freedman D. A., A note on screening regression equations. Am. Stat.
+    37, 152–155 (1983).
+  volume: '37'
+  year: '1983'
+- unstructured: C. Dwork V. Feldman M. Hardt T. Pitassi O. Reingold A. Roth Generalization
+    in adaptive data analysis and holdout reuse. http://arxiv.org/abs/1506.02629 (2015).
+- doi: 10.1145/293347.293351
+- doi: 10.7551/mitpress/7503.003.0040
+  unstructured: C.-T. Chu S. K. Kim Y.-A. Lin Y. Y. Yu G. Bradski A. Y. Ng K. Olukotun
+    “Map-reduce for machine learning on multicore ” in Advances in Neural Information
+    Processing Systems 19 ( NIPS 2006) B. Schölkopf J. C. Platt T. Hoffman Eds. (MIT
+    Press Cambridge MA 2006) pp. 281–288.
+- doi: 10.1007/11761679_29
+  unstructured: 'C. Dwork K. Kenthapadi F. McSherry I. Mironov M. Naor “Our data ourselves:
+    Privacy via distributed noise generation ” in Proceedings of the 24th Annual International
+    Conference on the Theory and Applications of Cryptographic Techniques (EUROCRYPT’06)
+    S. Vaudenay Ed. (Springer Berlin 2006) pp. 486–503.'
+- doi: 10.1561/0400000042
+- unstructured: C. Dwork V. Feldman M. Hardt T. Pitassi O. Reingold A. Roth Preserving
+    statistical validity in adaptive data analysis. http://arxiv.org/abs/1411.2664.
+- unstructured: 'L. Wasserman All of Statistics: A Concise Course in Statistical Inference
+    (Springer New York 2010).'
+doc_url: https://www.science.org/doi/pdf/10.1126/science.aaa9375
+doi: 10.1126/science.aaa9375
+files: []
+issue: '6248'
+journal: Science
+language: en
+month: 8
+pages: 636--638
+papis_id: 37e053c46f73422861ab937fd04e717f
+publisher: American Association for the Advancement of Science (AAAS)
+ref: dwork-science2015a
+time-added: 2026-11-30-12:58:12
+title: 'The reusable holdout: Preserving validity in adaptive data analysis'
+type: article
+url: https://doi.org/10.1126/science.aaa9375
+volume: '349'
+year: 2015
