@@ -56,7 +56,11 @@ ponweiser-ppsn2008a:
 
 qu-icml2026a:
   # for whatever reasen the first author's name was all in upper cases
-  author: "Qu, Jingang and Holzm{\"u}ller, David and Varoquaux, Ga{\"e}l and Le Morvan, Marine"
+  #
+  # The umlaut escapes here need a doubled backslash: YAML's own double-quote
+  # escaping consumes one level (\" -> "), so writing only \" loses the
+  # backslash entirely and exports a bare {"u} / {"e} instead of {\"u} / {\"e}.
+  author: "Qu, Jingang and Holzm{\\\"u}ller, David and Varoquaux, Ga{\\\"e}l and Le Morvan, Marine"
 
 rundel-icml2026a:
   # The authors styled the title as "$\texttt{ShaplEIG}$: ..." on OpenReview.
