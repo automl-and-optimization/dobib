@@ -1,0 +1,32 @@
+author: Rame, Alexandre and Couairon, Guillaume and Dancette, Corentin and Gaya, Jean-Baptiste
+  and Shukor, Mustafa and Soulier, Laure and Cord, Matthieu
+author_list:
+- family: Rame
+  given: Alexandre
+- family: Couairon
+  given: Guillaume
+- family: Dancette
+  given: Corentin
+- family: Gaya
+  given: Jean-Baptiste
+- family: Shukor
+  given: Mustafa
+- family: Soulier
+  given: Laure
+- family: Cord
+  given: Matthieu
+booktitle: Advances in Neural Information Processing Systems
+doi: 10.52202/075280-3114
+editor: A. Oh and T. Naumann and A. Globerson and K. Saenko and M. Hardt and S. Levine
+files: []
+pages: 71095--71134
+papis_id: 4fe2459d516c9ba5723b09f46867ae7a
+publisher: Curran Associates, Inc.
+ref: rame-neurips2023a
+time-added: 2026-11-30-12:59:32
+title: 'Rewarded soups: towards Pareto-optimal alignment by interpolating weights
+  fine-tuned on diverse rewards'
+type: inproceedings
+url: https://proceedings.neurips.cc/paper_files/paper/2023/file/e12a3b98b67e8395f639fde4c2b03168-Paper-Conference.pdf
+volume: '36'
+year: '2023'
