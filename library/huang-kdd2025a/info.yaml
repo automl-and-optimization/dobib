@@ -1,0 +1,515 @@
+author: Huang, Mingyu and Li, Ke
+author_list:
+- affiliation:
+  - name: University of Electronic Science and Technology of China, Chengdu, China
+  family: Huang
+  given: Mingyu
+- affiliation:
+  - name: University of Exeter, Exeter, United Kingdom
+  family: Li
+  given: Ke
+booktitle: Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and
+  Data Mining V.1
+citations:
+- doi: 10.1038/s41559-016-0045
+- author: Akiba Takuya
+  unstructured: 'Takuya Akiba, Shotaro Sano, Toshihiko Yanase, Takeru Ohta, and Masanori
+    Koyama. 2019. Optuna: A Next-generation Hyperparameter Optimization Framework.
+    In KDD''19 : Proc. of the 25th ACM SIGKDD International Conference on Knowledge
+    Discovery. ACM, 2623--2631.'
+  volume-title: 'Optuna: A Next-generation Hyperparameter Optimization Framework.
+    In KDD''19 : Proc. of the 25th ACM SIGKDD International Conference on Knowledge
+    Discovery. ACM, 2623--2631'
+  year: '2019'
+- doi: 10.1007/s10515-016-0197-7
+- author: Awad Noor H.
+  unstructured: 'Noor H. Awad, Neeratyoy Mallik, and Frank Hutter. 2021. DEHB: Evolutionary
+    Hyberband for Scalable, Robust and Efficient Hyperparameter Optimization. In IJCAI''21:
+    Proc. of the 13th International Joint Conference on Artificial Intelligence. ijcai.org,
+    2147--2153.'
+  volume-title: 'Robust and Efficient Hyperparameter Optimization. In IJCAI''21: Proc.
+    of the 13th International Joint Conference on Artificial Intelligence. ijcai.org,
+    2147--2153'
+  year: '2021'
+- author: Bansal Archit
+  unstructured: 'Archit Bansal, Danny Stoll, Maciej Janowski, Arber Zela, and Frank
+    Hutter. 2022. JAHS-Bench-201: A Foundation For Research On Joint Architecture
+    And Hyperparameter Search. In NeurIPS''22: Proc. of Advances in Neural Information
+    Processing Systems.'
+  volume-title: 'NeurIPS''22: Proc. of Advances in Neural Information Processing Systems.'
+  year: '2022'
+- author: Bardenet Rémi
+  unstructured: 'Rémi Bardenet, Mátyás Brendel, Balázs Kégl, and Michèle Sebag. 2013.
+    Collaborative hyperparameter tuning. In ICML''13: Proc. of the 30th International
+    Conference on Machine Learning (JMLR Workshop and Conference Proceedings, Vol.
+    28). JMLR.org, 199--207.'
+  volume: '207'
+  volume-title: 'ICML''13: Proc. of the 30th International Conference on Machine Learning
+    (JMLR Workshop and Conference Proceedings'
+  year: '2013'
+- author: Belkin Mikhail
+  unstructured: 'Mikhail Belkin, Daniel J. Hsu, and Partha Mitra. 2018. Overfitting
+    or perfect fitting? Risk bounds for classification and regression rules that interpolate.
+    In NIPS''18: Proc. of Advances in Neural Information Processing Systems. 2306--2317.'
+  volume-title: 'NIPS''18: Proc. of Advances in Neural Information Processing Systems.
+    2306--2317'
+  year: '2018'
+- author: Bergstra James
+  unstructured: 'James Bergstra, Rémi Bardenet, Yoshua Bengio, and Balázs Kégl. 2011.
+    Algorithms for Hyper-Parameter Optimization. In NIPS''11: Proc. of the 25th Annual
+    Conference on Neural Information Processing Systems. 2546--2554.'
+  volume-title: 'Algorithms for Hyper-Parameter Optimization. In NIPS''11: Proc. of
+    the 25th Annual Conference on Neural Information Processing Systems. 2546--2554'
+  year: '2011'
+- doi: 10.5555/2188385.2188395
+- author: Biedenkapp Andre
+  unstructured: 'Andre Biedenkapp, Joshua Marben, Marius Lindauer, and Frank Hutter.
+    2018. CAVE: Configuration Assessment, Visualization and Evaluation. In LION''18:
+    Proc. of the 12th International Conference, Vol. 11353. Springer, 115--130.'
+  volume: '11353'
+  volume-title: 'Visualization and Evaluation. In LION''18: Proc. of the 12th International
+    Conference'
+  year: '2018'
+- doi: 10.1002/widm.1484
+- author: Caruana Rich
+  unstructured: 'Rich Caruana, Steve Lawrence, and C. Lee Giles. 2000. Overfitting
+    in Neural Nets: Backpropagation, Conjugate Gradient, and Early Stopping. In NIPS''00:
+    Proc. of Advances in Neural Information Processing Systems. MIT Press, 402--408.'
+  volume-title: 'Conjugate Gradient, and Early Stopping. In NIPS''00: Proc. of Advances
+    in Neural Information Processing Systems'
+- author: Chen Tianqi
+  unstructured: 'Tianqi Chen and Carlos Guestrin. 2016. XGBoost: A Scalable Tree Boosting
+    System. In SIGKDD''16: Proc. of the 22nd ACM International Conference on Knowledge
+    Discovery and Data Mining. ACM, 785--794.'
+  volume-title: 'XGBoost: A Scalable Tree Boosting System. In SIGKDD''16: Proc. of
+    the 22nd ACM International Conference on Knowledge Discovery and Data Mining.
+    ACM, 785--794'
+  year: '2016'
+- doi: 10.1109/ACCESS.2023.3253818
+- doi: 10.1038/nrg3744
+- author: Dong Xuanyi
+  unstructured: 'Xuanyi Dong and Yi Yang. 2020. NAS-Bench-201: Extending the Scope
+    of Reproducible Neural Architecture Search. In ICLR''20: Proc. of the 8th International
+    Conference on Learning Representations. OpenReview.net.'
+  volume-title: 'ICLR''20: Proc. of the 8th International Conference on Learning Representations.
+    OpenReview.net.'
+  year: '2020'
+- doi: 10.1103/PhysRevLett.88.238701
+- doi: 10.24963/ijcai.2023/406
+- doi: 10.1145/3377325.3377501
+- author: Eggensperger Katharina
+  unstructured: 'Katharina Eggensperger, Philipp Müller, Neeratyoy Mallik, Matthias
+    Feurer, René Sass, Aaron Klein, Noor H. Awad, Marius Lindauer, and Frank Hutter.
+    2021. HPOBench: A Collection of Reproducible Multi-Fidelity Benchmark Problems
+    for HPO. In NeurIPS''21: Proc. of the Neural Information Processing Systems Track
+    on Datasets and Benchmarks.'
+  volume-title: 'HPOBench: A Collection of Reproducible Multi-Fidelity Benchmark Problems
+    for HPO. In NeurIPS''21: Proc. of the Neural Information Processing Systems Track
+    on Datasets and Benchmarks.'
+  year: '2021'
+- author: Eimer Theresa
+  unstructured: 'Theresa Eimer, Marius Lindauer, and Roberta Raileanu. 2023. Hyperparameters
+    in Reinforcement Learning and How To Tune Them. In ICML''23: Proc. of the International
+    Conference on Machine Learning (Proceedings of Machine Learning Research, Vol.
+    202). PMLR, 9104--9149.'
+  volume: '9149'
+  volume-title: 'Hyperparameters in Reinforcement Learning and How To Tune Them. In
+    ICML''23: Proc. of the International Conference on Machine Learning (Proceedings
+    of Machine Learning Research'
+  year: '2023'
+- author: Fahlberg Sarah A
+  unstructured: Sarah A Fahlberg, Chase R Freschlin, Pete Heinzelman, and Philip A
+    Romero. 2023. Neural network extrapolation to distant regions of the protein fitness
+    landscape. bioRxiv (2023), 2023--11.
+  volume-title: Neural network extrapolation to distant regions of the protein fitness
+    landscape. bioRxiv
+  year: '2023'
+- author: Falkner Stefan
+  unstructured: 'Stefan Falkner, Aaron Klein, and Frank Hutter. 2018. BOHB: Robust
+    and Efficient Hyperparameter Optimization at Scale. In ICML''18: Proc. of the
+    35th International Conference on Machine Learning, Vol. 80. PMLR, 1436--1445.'
+  volume: '80'
+  volume-title: 'ICML''18: Proc. of the 35th International Conference on Machine Learning'
+  year: '2018'
+- doi: 10.1609/aaai.v29i1.9354
+- author: Friedman Jerome H.
+  unstructured: 'Jerome H. Friedman. 2001. Greedy function approximation: A gradient
+    boosting machine. Annals of statistics (2001), 1189--1232.'
+  volume-title: 'Greedy function approximation: A gradient boosting machine. Annals
+    of statistics'
+  year: '2001'
+- article-title: Generative Adversarial Nets. In NIPS'14
+  author: Goodfellow Ian J.
+  first-page: '2672'
+  journal-title: Proc. Advances in Neural Information Processing Systems
+  unstructured: 'Ian J. Goodfellow, Jean Pouget-Abadie, Mehdi Mirza, Bing Xu, David
+    Warde-Farley, Sherjil Ozair, Aaron C. Courville, and Yoshua Bengio. 2014. Generative
+    Adversarial Nets. In NIPS''14: Proc. Advances in Neural Information Processing
+    Systems 27. 2672--2680.'
+  volume: '27'
+  year: '2014'
+- unstructured: Léo Grinsztajn Edouard Oyallon and Gaël Varoquaux. 2022. Why do tree-based
+    models still outperform deep learning on typical tabular data?. In NeurIPS.
+- doi: 10.1080/10556788.2020.1808977
+- unstructured: 'Moritz Herrmann F. Julian D. Lange Katharina Eggensperger Giuseppe
+    Casalicchio Marcel Wever Matthias Feurer David Rugamer Eyke Hullermeier Anne-Laure
+    Boulesteix and Bernd Bischl. 2024. Position Paper: Rethinking Empirical Research
+    in Machine Learning: Addressing Epistemic and Methodological Challenges of Experimentation.
+    In ICML''24: Proc. of the 41th International Conference on Machine Learning (Proceedings
+    of Machine Learning Research). PMLR accepted for publication.'
+- doi: 10.24963/ijcai.2023/621
+- doi: 10.1145/3728954
+  unstructured: 'Mingyu Huang Peili Mao and Ke Li. 2025. Rethinking Performance Analysis
+    for Configurable Software Systems: A Case Study from a Fitness Landscape Perspective.
+    arxiv: 2412.16888'
+- author: Hutter Frank
+  unstructured: 'Frank Hutter, Holger H. Hoos, and Kevin Leyton-Brown. 2011. Sequential
+    Model-Based Optimization for General Algorithm Configuration. In LION''11: Proc.
+    of the 5th International Conference on Learning and Intelligent Optimization,
+    Vol. 6683. Springer, 507--523.'
+  volume: '6683'
+  volume-title: 'Sequential Model-Based Optimization for General Algorithm Configuration.
+    In LION''11: Proc. of the 5th International Conference on Learning and Intelligent
+    Optimization'
+  year: '2011'
+- author: Hutter Frank
+  unstructured: Frank Hutter, Lars Kotthoff, and Joaquin Vanschoren. 2019. Automated
+    Machine Learning - Methods, Systems, Challenges. Springer.
+  volume-title: Systems, Challenges
+- author: Ishida Takashi
+  unstructured: 'Takashi Ishida, Ikko Yamane, Tomoya Sakai, Gang Niu, and Masashi
+    Sugiyama. 2020. Do We Need Zero Training Loss After Achieving Zero Training Error?.
+    In ICML''20: Proc. of the 37th International Conference on Machine Learning, Vol.
+    119. PMLR, 4604--4614.'
+  volume: '119'
+  volume-title: 'ICML''20: Proc. of the 37th International Conference on Machine Learning'
+  year: '2020'
+- doi: 10.1007/s10618-021-00737-9
+- author: Kandasamy Kirthevasan
+  unstructured: 'Kirthevasan Kandasamy, Gautam Dasarathy, Junier B. Oliva, Jeff G.
+    Schneider, and Barnabás Póczos. 2016. Gaussian Process Bandit Optimisation with
+    Multi-fidelity Evaluations. In NIPS''16: Proc. of Advances in Neural Information
+    Processing Systems. 992--1000.'
+  volume-title: 'Gaussian Process Bandit Optimisation with Multi-fidelity Evaluations.
+    In NIPS''16: Proc. of Advances in Neural Information Processing Systems. 992--1000'
+  year: '2016'
+- author: Kandasamy Kirthevasan
+  unstructured: 'Kirthevasan Kandasamy, Gautam Dasarathy, Jeff G. Schneider, and Barnabás
+    Póczos. 2017. Multi-fidelity Bayesian Optimisation with Continuous Approximations.
+    In ICML''17: Proc. of the 34th International Conference on Machine Learning, Vol.
+    70. PMLR, 1799--1808.'
+  volume: '70'
+  volume-title: 'Multi-fidelity Bayesian Optimisation with Continuous Approximations.
+    In ICML''17: Proc. of the 34th International Conference on Machine Learning'
+  year: '2017'
+- author: Karnin Zohar Shay
+  unstructured: 'Zohar Shay Karnin, Tomer Koren, and Oren Somekh. 2013. Almost Optimal
+    Exploration in Multi-Armed Bandits. In ICML''13: Proc. of the 30th International
+    Conference on Machine Learning, Vol. 28. JMLR.org, 1238--1246.'
+  volume: '28'
+  volume-title: 'Almost Optimal Exploration in Multi-Armed Bandits. In ICML''13: Proc.
+    of the 30th International Conference on Machine Learning'
+  year: '2013'
+- author: Kauffman Stuart A.
+  unstructured: 'Stuart A. Kauffman. 1993. The Origins of Order: Self-Organization
+    and Selection in Evolution. Oxford University Press, New York.'
+  volume-title: 'The Origins of Order: Self-Organization and Selection in Evolution'
+- author: Ke Guolin
+  unstructured: 'Guolin Ke, Qi Meng, Thomas Finley, Taifeng Wang, Wei Chen, Weidong
+    Ma, Qiwei Ye, and Tie-Yan Liu. 2017. LightGBM: A Highly Efficient Gradient Boosting
+    Decision Tree. In NIPS''17: Proc. of Advances in Neural Information Processing
+    Systems. 3146--3154.'
+  volume-title: 'LightGBM: A Highly Efficient Gradient Boosting Decision Tree. In
+    NIPS''17: Proc. of Advances in Neural Information Processing Systems. 3146--3154'
+  year: '2017'
+- author: Kim Jungtaek
+  unstructured: Jungtaek Kim, Saehoon Kim, and Seungjin Choi. 2017. Learning to warm-start
+    Bayesian hyperparameter optimization. CoRR, Vol. abs/1710.06219 (2017).
+  volume-title: Learning to warm-start Bayesian hyperparameter optimization. CoRR
+  year: '2017'
+- article-title: ImageNet Classification with Deep Convolutional Neural Networks.
+    In NIPS'12
+  author: Krizhevsky Alex
+  first-page: '1106'
+  journal-title: Proc. of Advances in Neural Information Processing Systems
+  unstructured: 'Alex Krizhevsky, Ilya Sutskever, and Geoffrey E. Hinton. 2012. ImageNet
+    Classification with Deep Convolutional Neural Networks. In NIPS''12: Proc. of
+    Advances in Neural Information Processing Systems 25. 1106--1114.'
+  volume: '25'
+  year: '2012'
+- author: Li Ke
+  unstructured: 'Ke Li and Fan Li. 2024. Multi-Fidelity Methods for Optimization:
+    A Survey. CoRR, Vol. abs/2402.09638 (2024).'
+  volume-title: 'Multi-Fidelity Methods for Optimization: A Survey. CoRR'
+  year: '2024'
+- author: Li Ke
+  unstructured: 'Ke Li, Heng Yang, and Willem Visser. 2023. DaNuoYi: Evolutionary
+    Multi-Task Injection Testing on Web Application Firewalls. IEEE Trans. Softw.
+    Eng. (2023). accepted for publication.'
+  volume-title: 'DaNuoYi: Evolutionary Multi-Task Injection Testing on Web Application
+    Firewalls'
+  year: '2023'
+- article-title: 'Hyperband: A Novel Bandit-Based Approach to Hyperparameter Optimization'
+  author: Li Lisha
+  journal-title: J. Mach. Learn. Res.
+  unstructured: 'Lisha Li, Kevin G. Jamieson, Giulia DeSalvo, Afshin Rostamizadeh,
+    and Ameet Talwalkar. 2017. Hyperband: A Novel Bandit-Based Approach to Hyperparameter
+    Optimization. J. Mach. Learn. Res., Vol. 18 (2017), 185:1--185:52.'
+  volume: '18'
+  year: '2017'
+- doi: 10.1145/3534678.3539369
+- doi: 10.1145/3395363.3397375
+- doi: 10.1109/TNNLS.2021.3104872
+- doi: 10.3390/a14020040
+- doi: 10.1016/j.ins.2013.04.015
+- author: McInnes Leland
+  unstructured: 'Leland McInnes and John Healy. 2018. UMAP: Uniform Manifold Approximation
+    and Projection for Dimension Reduction. CoRR, Vol. abs/1802.03426 (2018).'
+  volume-title: 'UMAP: Uniform Manifold Approximation and Projection for Dimension
+    Reduction. CoRR'
+  year: '2018'
+- doi: 10.1109/TEVC.2018.2846636
+- author: Mohan Aditya
+  unstructured: Aditya Mohan, Carolin Benjamins, Konrad Wienecke, Alexander Dockhorn,
+    and Marius Lindauer. 2023. AutoRL Hyperparameter Landscapes. CoRR, Vol. abs/2304.02396
+    (2023).
+  volume-title: AutoRL Hyperparameter Landscapes. CoRR
+  year: '2023'
+- author: Newman Mark EJ
+  unstructured: Mark EJ Newman. 2003. Mixing patterns in networks. Physical review
+    E, Vol. 67, 2 (2003), 026126.
+  volume-title: Mixing patterns in networks. Physical review E
+  year: '2003'
+- author: Ng Andrew Y.
+  unstructured: 'Andrew Y. Ng. 1997. Preventing "Overfitting" of Cross-Validation
+    Data. In ICML''97: Proc. of the Fourteenth International Conference on Machine
+    Learning. Morgan Kaufmann, 245--253.'
+  volume-title: 'ICML''97: Proc. of the Fourteenth International Conference on Machine
+    Learning. Morgan Kaufmann, 245--253'
+  year: '1997'
+- doi: 10.1145/1389095.1389204
+- unstructured: OpenAI. 2023. GPT-4 Technical Report. CoRR Vol. abs/2303.08774 (2023).
+- author: Ou Mingdong
+  unstructured: 'Mingdong Ou, Peng Cui, Jian Pei, Ziwei Zhang, and Wenwu Zhu. 2016.
+    Asymmetric Transitivity Preserving Graph Embedding. In KDD''16: Proc. of the 22nd
+    ACM SIGKDD International Conference on Knowledge Discovery and Data Mining. ACM,
+    1105--1114.'
+  volume-title: 'Asymmetric Transitivity Preserving Graph Embedding. In KDD''16: Proc.
+    of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data
+    Mining. ACM, 1105--1114'
+  year: '2016'
+- author: Papkou Andrei
+  unstructured: Andrei Papkou, Lucia Garcia-Pastor, Jose Antonio Escudero, and Andreas
+    Wagner. 2023. A rugged yet easily navigable fitness landscape. Science, Vol. 382,
+    6673 (2023), 3860.
+  volume-title: Jose Antonio Escudero, and Andreas Wagner
+  year: '2023'
+- doi: 10.1038/s41576-018-0069-z
+- author: Perrone Valerio
+  unstructured: 'Valerio Perrone and Huibin Shen. 2019. Learning search spaces for
+    Bayesian optimization: Another view of hyperparameter transfer learning. In NIPS''19:
+    Proc. of the 2019 Annual Conference on Neural Information Processing Systems.
+    12751--12761.'
+  volume-title: 'NIPS''19: Proc. of the 2019 Annual Conference on Neural Information
+    Processing Systems. 12751--12761'
+  year: '2019'
+- author: Pimenta Cristiano Guimar
+  unstructured: 'Cristiano Guimar aes Pimenta, Alex Guimar aes Cardoso de Sá, Gabriela
+    Ochoa, and Gisele L. Pappa. 2020. Fitness Landscape Analysis of Automated Machine
+    Learning Search Spaces. In EvoCOP''20: Proc. of the 20th European Conference Evolutionary
+    Computation in Combinatorial Optimization, Vol. 12102. Springer, 114--130.'
+  volume: '12102'
+  volume-title: 'Fitness Landscape Analysis of Automated Machine Learning Search Spaces.
+    In EvoCOP''20: Proc. of the 20th European Conference Evolutionary Computation
+    in Combinatorial Optimization'
+- doi: 10.1109/TEVC.2011.2163638
+- doi: 10.1145/3558774
+- author: Rakotoarison Herilalaina
+  unstructured: 'Herilalaina Rakotoarison, Louisot Milijaona, Andry Rasoanaivo, Michèle
+    Sebag, and Marc Schoenauer. 2022. Learning meta-features for AutoML. In ICLR''10:
+    Proc. of the 10th International Conference on Learning Representations. OpenReview.net.'
+  volume-title: 'ICLR''10: Proc. of the 10th International Conference on Learning
+    Representations. OpenReview.net.'
+  year: '2022'
+- author: Recht Benjamin
+  unstructured: 'Benjamin Recht, Rebecca Roelofs, Ludwig Schmidt, and Vaishaal Shankar.
+    2019. Do ImageNet Classifiers Generalize to ImageNet?. In ICML''19: Proc. of the
+    36th International Conference on Machine Learning (Proceedings of Machine Learning
+    Research, Vol. 97). PMLR, 5389--5400.'
+  volume: '5400'
+  volume-title: 'ICML''19: Proc. of the 36th International Conference on Machine Learning
+    (Proceedings of Machine Learning Research'
+  year: '2019'
+- author: Roelofs Rebecca
+  unstructured: 'Rebecca Roelofs, Vaishaal Shankar, Benjamin Recht, Sara Fridovich-Keil,
+    Moritz Hardt, John Miller, and Ludwig Schmidt. 2019. A Meta-Analysis of Overfitting
+    in Machine Learning. In PNeurIPS''19: Annual Conference on Neural Information
+    Processing Systems 2019. 9175--9185.'
+  volume-title: 'PNeurIPS''19: Annual Conference on Neural Information Processing
+    Systems'
+  year: '2019'
+- author: Romero Philip A
+  unstructured: Philip A Romero and Frances H Arnold. 2009. Exploring protein fitness
+    landscapes by directed evolution. Nature reviews Molecular cell biology, Vol.
+    10, 12 (2009), 866--876.
+  volume-title: Exploring protein fitness landscapes by directed evolution. Nature
+    reviews Molecular cell biology
+  year: '2009'
+- doi: 10.1145/3470918
+- doi: 10.1007/978-3-031-14714-2_40
+- author: Smith-Miles Kate
+  unstructured: Kate Smith-Miles. 2008. Cross-disciplinary perspectives on meta-learning
+    for algorithm selection. ACM Comput. Surv., Vol. 41, 1 (2008), 6:1--6:25.
+  volume: '41'
+  volume-title: ACM Comput. Surv.
+  year: '2008'
+- author: Snoek Jasper
+  unstructured: 'Jasper Snoek, Hugo Larochelle, and Ryan P. Adams. 2012. Practical
+    Bayesian Optimization of Machine Learning Algorithms. In NIPS''12: Proc of the
+    26th Annual Conference on Neural Information Processing Systems 2012. 2960--2968.'
+  volume-title: 'Practical Bayesian Optimization of Machine Learning Algorithms. In
+    NIPS''12: Proc of the 26th Annual Conference on Neural Information Processing
+    Systems'
+  year: '2012'
+- doi: 10.1037/11491-005
+  unstructured: Charles Spearman. 1961. The proof and measurement of association between
+    two things. (1961).
+- author: Srinivas Niranjan
+  unstructured: 'Niranjan Srinivas, Andreas Krause, Sham M. Kakade, and Matthias W.
+    Seeger. 2010. Gaussian Process Optimization in the Bandit Setting: No Regret and
+    Experimental Design. In ICML''10: Proc. of the 27th International Conference on
+    Machine Learning. Omnipress, 1015--1022.'
+  volume-title: 'Gaussian Process Optimization in the Bandit Setting: No Regret and
+    Experimental Design. In ICML''10: Proc. of the 27th International Conference on
+    Machine Learning. Omnipress, 1015--1022'
+- doi: 10.1126/science.267.5206.1935
+- author: Swersky Kevin
+  unstructured: Kevin Swersky, Jasper Snoek, and Ryan P Adams. 2013. Multi-task Bayesian
+    optimization. NIPS, Vol. 26 (2013).
+  volume: '26'
+  volume-title: NIPS
+  year: '2013'
+- doi: 10.1109/TEVC.2013.2281502
+- author: Teixeira Matheus Cândido
+  unstructured: 'Matheus Cândido Teixeira and Gisele L. Pappa. 2022. Understanding
+    AutoML search spaces with local optima networks. In GECCO''22: Genetic and Evolutionary
+    Computation Conference. ACM, 449--457.'
+  volume-title: 'GECCO''22: Genetic and Evolutionary Computation Conference. ACM,
+    449--457'
+- author: Trotman James
+  unstructured: 'James Trotman. 2019. Meta Kaggle: Competition Shake-Up. https://www.kaggle.com/jtrotman/meta-kaggle-competition-shake-up'
+  volume-title: 'Meta Kaggle: Competition Shake-Up. https://www.kaggle.com/jtrotman/meta-kaggle-competition-shake-up'
+  year: '2019'
+- author: Tu Renbo
+  unstructured: 'Renbo Tu, Nicholas Roberts, Mikhail Khodak, Junhong Shen, Frederic
+    Sala, and Ameet Talwalkar. 2022. NAS-Bench-360: Benchmarking Neural Architecture
+    Search on Diverse Tasks. In NeurIPS''22: Proc. of Advances in Neural Information
+    Processing Systems.'
+  volume-title: 'NeurIPS''22: Proc. of Advances in Neural Information Processing Systems.'
+  year: '2022'
+- doi: 10.1038/s41586-022-04506-6
+- author: Jan
+  unstructured: Jan N. van Rijn and Frank Hutter. 2017. An Empirical Study of Hyperparameter
+    Importance Across Datasets. In AutoML@PKDD/ECML, Vol. 1998. CEUR-WS.org, 91--98.
+  volume-title: van Rijn and Frank Hutter
+  year: '2017'
+- author: Vanschoren Joaquin
+  unstructured: 'Joaquin Vanschoren. 2018. Meta-Learning: A Survey. CoRR, Vol. abs/1810.03548
+    (2018). showeprint[arXiv]1810.03548'
+  volume-title: A Survey. CoRR
+  year: '2018'
+- article-title: Attention is All you Need. In NIPS'17
+  author: Vaswani Ashish
+  first-page: '5998'
+  journal-title: Proc. of Advances in Neural Information Processing Systems
+  unstructured: 'Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion
+    Jones, Aidan N. Gomez, Lukasz Kaiser, and Illia Polosukhin. 2017. Attention is
+    All you Need. In NIPS''17: Proc. of Advances in Neural Information Processing
+    Systems 30. 5998--6008.'
+  volume: '30'
+  year: '2017'
+- doi: 10.1109/TEVC.2010.2046175
+- doi: 10.1109/TEVC.2022.3157143
+- article-title: Energy Landscape Theory, Funnels, Specificity, and Optimal Criterion
+    of Biomolecular
+  author: Wang Jin
+  journal-title: Binding. Phys. Rev. Lett.
+  unstructured: Jin Wang and Gennady M. Verkhivker. 2003. Energy Landscape Theory,
+    Funnels, Specificity, and Optimal Criterion of Biomolecular Binding. Phys. Rev.
+    Lett., Vol. 90 (May 2003), 188101. Issue 18.
+  volume: '90'
+  year: '2003'
+- author: Wang Linnan
+  unstructured: 'Linnan Wang, Rodrigo Fonseca, and Yuandong Tian. 2020. Learning Search
+    Space Partition for Black-box Optimization using Monte Carlo Tree Search. In NeurIPS''20:
+    Proc. of Advances in Neural Information Processing Systems.'
+  volume-title: 'NeurIPS''20: Proc. of Advances in Neural Information Processing Systems.'
+  year: '2020'
+- doi: 10.24963/ijcai.2023/487
+- author: Weinberger Edward
+  unstructured: Edward Weinberger. 1990. Correlated and uncorrelated fitness landscapes
+    and how to tell the difference. Biological cybernetics, Vol. 63, 5 (1990), 325--336.
+  volume-title: Correlated and uncorrelated fitness landscapes and how to tell the
+    difference. Biological cybernetics
+  year: '1990'
+- author: Williams Phoenix Neale
+  unstructured: 'Phoenix Neale Williams and Ke Li. 2023. Black-Box Sparse Adversarial
+    Attack via Multi-Objective Optimisation. In CVPR''23: Proc. of the 2023 IEEE/CVF
+    Conference on Computer Vision and Pattern Recognition. IEEE, 12291--12301.'
+  volume-title: 'CVPR''23: Proc. of the 2023 IEEE/CVF Conference on Computer Vision
+    and Pattern Recognition. IEEE, 12291--12301'
+  year: '2023'
+- author: Wistuba Martin
+  unstructured: Martin Wistuba, Nicolas Schilling, and Lars Schmidt-Thieme. 2015a.
+    Learning Data Set Similarities for Hyperparameter Optimization Initializations.
+    In Proc. of the 2015 MetaSel workshop at PKDD-ECML, Vol. 1455. CEUR-WS.org, 15--26.
+  volume: '1455'
+  volume-title: Proc. of the 2015 MetaSel workshop at PKDD-ECML
+  year: '2015'
+- doi: 10.1109/DSAA.2015.7344817
+- author: Wright Sewall
+  unstructured: Sewall Wright. 1932. The roles of mutations, inbreeding, crossbreeding
+    and selection in evolution. In Proc. of the 11th International Congress of Genetics,
+    Vol. 1. 356--366.
+  volume: '1'
+  volume-title: Proc. of the 11th International Congress of Genetics
+  year: '1932'
+- doi: 10.1016/j.neucom.2020.07.061
+- author: Ying Chris
+  unstructured: 'Chris Ying, Aaron Klein, Eric Christiansen, Esteban Real, Kevin Murphy,
+    and Frank Hutter. 2019. NAS-Bench-101: Towards Reproducible Neural Architecture
+    Search. In ICML''19: Proc. of the 36th International Conference on Machine Learning
+    (Proceedings of Machine Learning Research, Vol. 97). PMLR, 7105--7114.'
+  volume: '7114'
+  volume-title: 'ICML''19: Proc. of the 36th International Conference on Machine Learning
+    (Proceedings of Machine Learning Research'
+  year: '2019'
+- doi: 10.1145/3660808
+- doi: 10.1145/3520304.3528981
+- author: Zhou Shasha
+  unstructured: Shasha Zhou, Ke Li, and Geyong Min. 2022b. Attention-Based Genetic
+    Algorithm for Adversarial Attack in Natural Language Processing. In PPSN'22L Proc.
+    of the 17th International Conference on Parallel Problem Solving from Nature,
+    Vol. 13398. Springer, 341--355.
+  volume: '13398'
+  volume-title: Attention-Based Genetic Algorithm for Adversarial Attack in Natural
+    Language Processing. In PPSN'22L Proc. of the 17th International Conference on
+    Parallel Problem Solving from Nature
+  year: '2022'
+doc_url: https://dl.acm.org/doi/pdf/10.1145/3690624.3709229
+doi: 10.1145/3690624.3709229
+eventtitle: 'KDD ''25: The 31st ACM SIGKDD Conference on Knowledge Discovery and Data
+  Mining'
+files: []
+month: 7
+pages: 555--564
+papis_id: c54c17dabcf94be0a993eff11fa7ee13
+publisher: ACM
+ref: huang-kdd2025a
+time-added: 2026-12-01-23:01:03
+title: 'On the Hyperparameter Loss Landscapes of Machine Learning Models: An Exploratory
+  Study'
+type: inproceedings
+url: https://doi.org/10.1145/3690624.3709229
+venue: Toronto ON Canada
+year: 2025
