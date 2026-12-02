@@ -1,0 +1,27 @@
+author: Petzka, Henning and Kamp, Michael and Adilova, Linara and Sminchisescu, Cristian
+  and Boley, Mario
+author_list:
+- family: Petzka
+  given: Henning
+- family: Kamp
+  given: Michael
+- family: Adilova
+  given: Linara
+- family: Sminchisescu
+  given: Cristian
+- family: Boley
+  given: Mario
+booktitle: Advances in Neural Information Processing Systems
+editor: M. Ranzato and A. Beygelzimer and Y. Dauphin and P.S. Liang and J. Wortman
+  Vaughan
+files: []
+pages: 18420--18432
+papis_id: 404a4c704ffd265397b3cc611bb89fbe
+publisher: Curran Associates, Inc.
+ref: petzka-neurips2021a
+time-added: 2026-12-02-19:05:19
+title: Relative Flatness and Generalization
+type: inproceedings
+url: https://proceedings.neurips.cc/paper_files/paper/2021/file/995f5e03890b029865f402e83a81c29d-Paper.pdf
+volume: '34'
+year: '2021'
