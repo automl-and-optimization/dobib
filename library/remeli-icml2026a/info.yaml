@@ -1,0 +1,36 @@
+abstract: Pairwise comparisons combined with aggregation methods like Elo have become
+  central to evaluating generative models, yet concerns remain that they reward superficial
+  stylistic cues or display judge biases. In a more positive turn, we show that model
+  rankings from pairwise comparisons strongly agree with ground-truth-based accuracy
+  rankings when such ground truth is available for comparison. By converting five
+  well-known benchmarks into free-form generative evaluations, we find that Elo rankings
+  achieve a Spearman correlation above 0.9 with accuracy rankings and substantially
+  outperform direct evaluation when the judge is weak. Furthermore, style and judge
+  bias have only minor effects on model rankings, despite most judgments occurring
+  on pairs where both candidate answers are correct (or incorrect). On such pairs,
+  we find that repetition after the final answer (echo) is a causal driver of judge
+  preference.
+author: Remeli, Mina and Hardt, Moritz
+author_list:
+- family: Remeli
+  given: Mina
+- family: Hardt
+  given: Moritz
+booktitle: Proceedings of the 43rd International Conference on Machine Learning
+editor: Zhang, Tong and Dudik, Miroslav and Jaggi, Martin and Agarwal, Alekh and Li,
+  Sharon and Schuurmans, Dale and Zhu, Jerry and Berkenkamp, Felix and Dong, Hanze
+  and Bietti, Alberto
+files: []
+month: 06--11 Jul
+pages: 104346--104363
+papis_id: 11c6d840f4a29c18cf5ecaa85d748a34
+pdf: https://raw.githubusercontent.com/mlresearch/v306/main/assets/remeli26a/remeli26a.pdf
+publisher: PMLR
+ref: remeli-icml2026a
+series: Proceedings of Machine Learning Research
+time-added: 2026-12-08-15:14:10
+title: 'Correct Looks Better: Pairwise Comparisons Reveal Accuracy Rankings'
+type: inproceedings
+url: https://proceedings.mlr.press/v306/remeli26a.html
+volume: '306'
+year: '2026'
