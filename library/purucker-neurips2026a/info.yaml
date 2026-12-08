@@ -1,0 +1,34 @@
+author: Purucker, Lennart and Tschalzev, Andrej and Erickson, Nick and Blayer, Gioia
+  and Holzmüller, David and Arazi, Alan and Pfefferle, Alexander and Tajjar, Mustafa
+  and Varoquaux, Gaël and Hutter, Frank
+author_list:
+- family: Purucker
+  given: Lennart
+- family: Tschalzev
+  given: Andrej
+- family: Erickson
+  given: Nick
+- family: Blayer
+  given: Gioia
+- family: Holzmüller
+  given: David
+- family: Arazi
+  given: Alan
+- family: Pfefferle
+  given: Alexander
+- family: Tajjar
+  given: Mustafa
+- family: Varoquaux
+  given: Gaël
+- family: Hutter
+  given: Frank
+booktitle: The Fortieth Annual Conference on Neural Information Processing Systems
+  Evaluations and Datasets Track
+files: []
+papis_id: 4b35f2e19bdc4d33632b93592156c002
+ref: purucker-neurips2026a
+time-added: 2026-12-08-15:11:13
+title: 'Beyond IID: How General Are Tabular Foundation Models, Really?'
+type: inproceedings
+url: https://openreview.net/forum?id=Mk0ohjszwO
+year: '2026'
