@@ -1,0 +1,37 @@
+abstract: Comparing the performance of two configurations of a given algorithm plays
+  a critical role in algorithm configuration and performance optimisation, be it automated
+  or manual, and requires substantial computational resources. Time is often wasted
+  on less promising configurations but also on instances that require a long running
+  time regardless of the configuration. Prior work has shown that by running an algorithm
+  on carefully selected instances, the time required to accurately decide the better
+  of two given algorithms can be  significantly reduced. In this work, we explore
+  ways to apply a similar selection process to compare two configurations of the same
+  algorithm. We adapted four selection methods from the literature to work with the
+  performance model used in model-based configurators and evaluated them on six benchmarks.
+  Our experimental evaluation shows that, depending on the problem instances and their
+  running time distribution, a decision can be reached 5 to 3000 times faster than
+  with random sampling, the method used in current state-of-the-art configurators.
+author: Anastacio, Marie and Matricon, Théo and Hoos, Holger
+author_list:
+- family: Anastacio
+  given: Marie
+- family: Matricon
+  given: Théo
+- family: Hoos
+  given: Holger
+booktitle: ECMLPKDD Workshop on Meta-Knowledge Transfer
+editor: Brazdil, Pavel and van Rijn, Jan N. and Gouk, Henry and Mohr, Felix
+files: []
+month: 23 Sep
+pages: 11--23
+papis_id: 0c646dd46c2e3c0065ae0939c4085112
+pdf: https://proceedings.mlr.press/v191/anastacio22a/anastacio22a.pdf
+publisher: PMLR
+ref: anastacio-ecmlpkdd2022a
+series: Proceedings of Machine Learning Research
+time-added: 2026-12-08-14:21:36
+title: Instance selection for configuration performance comparison
+type: inproceedings
+url: https://proceedings.mlr.press/v191/anastacio22a.html
+volume: '191'
+year: '2022'
