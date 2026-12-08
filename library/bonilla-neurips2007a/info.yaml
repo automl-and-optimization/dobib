@@ -1,0 +1,21 @@
+author: Bonilla, Edwin and Chai, Kian and Williams, Christopher
+author_list:
+- family: Bonilla
+  given: Edwin
+- family: Chai
+  given: Kian
+- family: Williams
+  given: Christopher
+booktitle: Advances in Neural Information Processing Systems
+editor: J. Platt and D. Koller and Y. Singer and S. Roweis
+files: []
+pages: ''
+papis_id: 2c78acb75b70a5a52e2bb48d1a75b70f
+publisher: Curran Associates, Inc.
+ref: bonilla-neurips2007a
+time-added: 2026-12-08-14:49:49
+title: Multi-task Gaussian Process Prediction
+type: inproceedings
+url: https://proceedings.neurips.cc/paper_files/paper/2007/file/66368270ffd51418ec58bd793f2d9b1b-Paper.pdf
+volume: '20'
+year: '2007'
