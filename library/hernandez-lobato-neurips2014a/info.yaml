@@ -1,0 +1,21 @@
+author: Hernández-Lobato, José Miguel and Hoffman, Matthew W. and Ghahramani, Zoubin
+author_list:
+- family: Hernández-Lobato
+  given: José Miguel
+- family: Hoffman
+  given: Matthew W.
+- family: Ghahramani
+  given: Zoubin
+booktitle: Advances in Neural Information Processing Systems
+editor: Z. Ghahramani and M. Welling and C. Cortes and N. Lawrence and K. Weinberger
+files: []
+pages: ''
+papis_id: 33a96fb4f1fe13f68fb4b922228733c2
+publisher: Curran Associates, Inc.
+ref: hernandez-lobato-neurips2014a
+time-added: 2026-12-08-14:47:23
+title: Predictive Entropy Search for Efficient Global Optimization of Black-box Functions
+type: inproceedings
+url: https://proceedings.neurips.cc/paper_files/paper/2014/file/6488484c982e9af5c35689523ba1abfe-Paper.pdf
+volume: '27'
+year: '2014'
