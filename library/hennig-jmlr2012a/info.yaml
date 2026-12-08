@@ -1,0 +1,18 @@
+author: Hennig, Philipp and Schuler, Christian J.
+author_list:
+- family: Hennig
+  given: Philipp
+- family: Schuler
+  given: Christian J.
+files: []
+journal: Journal of Machine Learning Research
+number: '57'
+pages: 1809--1837
+papis_id: 6940427cda0c057de616355e7596bcf5
+ref: hennig-jmlr2012a
+time-added: 2026-12-08-14:48:08
+title: Entropy Search for Information-Efficient Global Optimization
+type: article
+url: http://jmlr.org/papers/v13/hennig12a.html
+volume: '13'
+year: '2012'
