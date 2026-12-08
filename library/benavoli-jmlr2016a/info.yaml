@@ -1,0 +1,20 @@
+author: Benavoli, Alessio and Corani, Giorgio and Mangili, Francesca
+author_list:
+- family: Benavoli
+  given: Alessio
+- family: Corani
+  given: Giorgio
+- family: Mangili
+  given: Francesca
+files: []
+journal: Journal of Machine Learning Research
+number: '5'
+pages: 1--10
+papis_id: 361b04a6baaaeaa2afbe76fbe0189c5b
+ref: benavoli-jmlr2016a
+time-added: 2026-12-08-14:51:17
+title: Should We Really Use Post-Hoc Tests Based on Mean-Ranks?
+type: article
+url: http://jmlr.org/papers/v17/benavoli16a.html
+volume: '17'
+year: '2016'
