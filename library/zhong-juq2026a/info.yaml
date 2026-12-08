@@ -1,0 +1,153 @@
+abstract: "<jats:p>Abstract.</jats:p>\n                  <jats:p>Optimal experimental
+  design (OED) provides a systematic approach to quantify and maximize the value of
+  experimental data. Under a Bayesian approach, conventional OED maximizes the expected
+  information gain (EIG) on model parameters. However, we are often interested not
+  in the parameters themselves but in predictive quantities of interest (QoIs) that
+  depend on the parameters in a nonlinear manner. We present a computational framework
+  of predictive goal-oriented OED (GO-OED) suitable for nonlinear observation and
+  prediction models that seeks the experimental design providing the greatest EIG
+  on the QoIs. In particular, we propose a nested Monte Carlo estimator for the QoI
+  EIG, featuring Markov chain Monte Carlo for posterior sampling and kernel density
+  estimation for evaluating the posterior-predictive density and its Kullback–Leibler
+  divergence from the prior-predictive density. The GO-OED design is then found by
+  maximizing the EIG over the design space using Bayesian optimization. We demonstrate
+  the effectiveness of the overall nonlinear GO-OED method and illustrate its difference
+  versus the conventional non-GO-OED through various test problems and an application
+  of sensor placement for source inversion in a convection-diffusion field.</jats:p>"
+author: Zhong, Shijie and Shen, Wanggang and Catanach, Tommie and Huan, Xun
+author_list:
+- affiliation:
+  - name: PhD student, Department of Mechanical Engineering, Johns Hopkins University,
+      Baltimore, MD 21218 USA.
+  family: Zhong
+  given: Shijie
+- affiliation:
+  - name: PhD graduate, Department of Mechanical Engineering, University of Michigan,
+      Ann Arbor, MI 48109 USA.
+  family: Shen
+  given: Wanggang
+- affiliation:
+  - name: Principal Member of the Technical Staff, Computational Data Science, Sandia
+      National Laboratories, Livermore, CA 94551 USA.
+  family: Catanach
+  given: Tommie
+- affiliation:
+  - name: Department of Mechanical Engineering, University of Michigan, Ann Arbor,
+      MI 48109 USA.
+  family: Huan
+  given: Xun
+citations:
+- doi: 10.1088/1361-6420/abe10c
+- doi: 10.1023/A:1020281327116
+- doi: 10.1093/oso/9780199296590.001.0001
+- doi: 10.1088/1361-6420/aad210
+- author: Barber D.
+  first-page: '201'
+  volume-title: Advances in Neural Information Processing Systems 16
+  year: '2003'
+- doi: 10.1016/j.cma.2018.01.053
+- doi: 10.1214/aos/1176344689
+- doi: 10.1201/b10905
+- doi: 10.1137/16M1087229
+- doi: 10.1137/18M1181675
+- doi: 10.1016/j.jcp.2020.109518
+- doi: 10.1016/0167-9473(92)00066-Z
+- unstructured: T. A. Catanach and J. L. Beck, Bayesian Updating and Uncertainty Quantification
+    Using Sequential Tempered MCMC with the Rank-One Modified Metropolis Algorithm,
+    preprint, arXiv:1804.08738, 2018.
+- doi: 10.1214/ss/1177009939
+- doi: 10.1007/978-3-030-47845-2
+- doi: 10.1080/01621459.1996.10476956
+- doi: 10.1088/1361-6420/ad04ec
+- doi: 10.1039/b509983h
+- doi: 10.1007/s11222-022-10159-2
+- author: Fedorov V. V.
+  volume-title: Theory of Optimal Experiments
+  year: '1972'
+- unstructured: C. Feng and Y. M. Marzouk, A Layered Multiple Importance Sampling
+    Scheme for Focused Optimal Bayesian Experimental Design, preprint, https://arxiv.org/abs/1903.11187,
+    2019.
+- doi: 10.1086/670067
+- author: Foster A.
+  first-page: '14036'
+  volume-title: Advances in Neural Information Processing Systems 32
+  year: '2019'
+- doi: 10.1287/educ.2018.0188
+  unstructured: P. I. Frazier, Bayesian Optimization, In Recent advances in optimization
+    and modeling of contemporary problems, 2018, https://doi.org/10.1287/educ.2018.0188.
+- doi: 10.2140/camcos.2010.5.65
+- doi: 10.1201/9780367815493
+- doi: 10.1017/S0962492924000023
+- doi: 10.1016/j.jcp.2012.08.013
+- doi: 10.1615/Int.J.UncertaintyQuantification.2014006730
+- doi: 10.1023/A:1008306431147
+- doi: 10.1080/01621459.1996.10476701
+- unstructured: S. Kleinegesse and M. U. Gutmann, Bayesian experimental design for
+    implicit models by mutual information neural estimation, in Proceedings of the
+    37th International Conference on Machine Learning (ICML 2020), Proceedings of
+    Machine Learning Research, H. Daumé and A. Singh, eds. PMLR, 2020, pp. 5316–5326.
+- doi: 10.1007/s11222-021-10042-6
+- doi: 10.1016/0045-7825(79)90034-3
+- doi: 10.1214/aoms/1177728069
+- doi: 10.1016/j.cma.2013.02.017
+- doi: 10.1007/978-3-662-38527-2_55
+  unstructured: J. Močkus, On Bayesian methods for seeking the extremum, in Optimization
+    Techniques IFIP Technical Conference, IFIP, 1974, pp. 400–404.
+- author: Nocedal J.
+  volume-title: Numerical Optimization
+  year: '2006'
+- unstructured: 'F. Nogueira, Bayesian Optimization: Open Source Constrained Global
+    Optimization Tool for Python, https://github.com/fmfn/BayesianOptimization, 2014.'
+- doi: 10.1007/s11222-017-9734-x
+- doi: 10.1080/01621459.1990.10475307
+- author: Paulin D.
+  first-page: '310'
+  journal-title: Probability
+  volume: '25'
+  year: '2019'
+- author: Pedregosa F.
+  first-page: '2825'
+  journal-title: J. Mach. Learn. Res.
+  volume: '12'
+  year: '2011'
+- unstructured: 'M. Pelikan, D. E. Goldberg, and E. Cantú-Paz, BOA: The Bayesian optimization
+    algorithm, in GECCO’99: Proceedings of the First Annual Conference on Genetic
+    and Evolutionary Computation, Volume 1, W. Bahnzaf and J. M. Daida, eds. Morgan
+    Kaufmann, San Francisco, 1999, pp. 525–532.'
+- doi: 10.1214/19-AOS1916
+- unstructured: B. Poole, S. Ozair, A. Van Den Oord, A. Alemi, and G. Tucker, On variational
+    bounds of mutual information, in Proceedings of the 36th International Conference
+    on Machine Learning (ICML 2019), Proceedings of Machine Learning Research 97,
+    K. Chaudhuri and R. Salakhutdinov, eds. ICML, 2019, pp. 5171–5180.
+- doi: 10.1214/23-STS915
+- author: Rasmussen C. E.
+  volume-title: Gaussian Processes for Machine Learning
+  year: '2006'
+- doi: 10.1007/978-1-4757-4145-2
+- doi: 10.1146/annurev-statistics-031219-041300
+- doi: 10.1214/15-BA977
+- doi: 10.1111/insr.12107
+- doi: 10.1198/1061860032012
+- doi: 10.1109/JPROC.2015.2494218
+- doi: 10.1201/9781315117195
+- doi: 10.1145/3582078
+- doi: 10.1137/21M1466542
+- doi: 10.1007/s10898-020-00923-x
+doc_url: https://epubs.siam.org/doi/pdf/10.1137/24M1649344
+doi: 10.1137/24m1649344
+files: []
+issue: '1'
+journal: SIAM/ASA Journal on Uncertainty Quantification
+language: en
+month: 3
+pages: 19--47
+papis_id: c7a78029f9f861da663224ed502e9aeb
+publisher: Society for Industrial & Applied Mathematics (SIAM)
+ref: zhong-juq2026a
+time-added: 2026-12-08-14:53:14
+title: Goal-Oriented Bayesian Optimal Experimental Design for Nonlinear Models Using
+  Markov Chain Monte Carlo
+type: article
+url: https://doi.org/10.1137/24m1649344
+volume: '14'
+year: 2026
