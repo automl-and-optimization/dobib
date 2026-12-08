@@ -27,8 +27,10 @@ dobib/
 
 ## Requirements
 
-- [Papis](https://papis.readthedocs.io) (`pipx install papis` or `pip install papis`)
+- [Papis](https://papis.readthedocs.io) at the versions pinned in `requirements.txt` (`pip install -r requirements.txt`)
 - `git`, `python3`
+
+The LaTeX encoding of `references.bib` depends on the installed `bibtexparser` version: 2.x re-encodes accents, quotes and symbols differently from 1.x, so exporting with it rewrites hundreds of unrelated lines. Keep `bibtexparser` at the pinned 1.4.4 (Papis 0.15.0) and change the pin only in a dedicated regeneration commit.
 
 ## Setup
 

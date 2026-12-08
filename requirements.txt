@@ -1,0 +1,2 @@
+papis==0.15.0
+bibtexparser==1.4.4
