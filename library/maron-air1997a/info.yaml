@@ -1,0 +1,207 @@
+author: Maron, Oden and Moore, Andrew W.
+author_list:
+- affiliation: []
+  family: Maron
+  given: Oden
+- affiliation: []
+  family: Moore
+  given: Andrew W.
+citations:
+- author: D. W. Aha
+  series-title: Technical Report
+  unstructured: 'Aha, D. W. (1990). A Study of Instance-Based Algorithms for Supervised
+    Learning Tasks: Mathematical, Empirical and Psychological Evaluations. PhD. Thesis;
+    Technical Report No. 90–42, University of California, Irvine.'
+  volume-title: 'A Study of Instance-Based Algorithms for Supervised Learning Tasks:
+    Mathematical, Empirical and Psychological Evaluations'
+  year: '1990'
+- doi: 10.1007/978-94-017-2053-3_2
+  unstructured: Atkeson, C. G., Moore, A. W. & Schaal, S. A. (1997). Locally Weighted
+    Learning. AI Review, this issue.
+- unstructured: Atkeson, C. G. (1990). Memory-Based Approaches to Approximating Continuous
+    Functions. In 1990 Workshop on Nonlinear Modeling and Forecasting. Adison-Wesley.
+- author: L. Bottou
+  doi: 10.1162/neco.1992.4.6.888
+  first-page: '888'
+  journal-title: Neural Computation
+  unstructured: 'Bottou, L. & Vapnik, V. (1992). Local Learning Algorithms. Neural
+    Computation
+
+    4: 888–900.'
+  volume: '4'
+  year: '1992'
+- unstructured: Box, G. E. P., Hunter, W. G. & and Hunter, J. S. (1978). Statistics
+    for Experimenters. Wiley.
+- doi: 10.1016/B978-1-55860-335-6.50012-X
+  unstructured: 'Caruana, R. A. & and Freitag, D. (1994). Greedy Attribute Selection.
+    In Machine Learning: Proceedings of the Eleventh International Conference, pp.
+    28–36. Morgan Kaufmann.'
+- author: W. S. Cleveland
+  doi: 10.1016/0304-4076(88)90077-2
+  first-page: '87'
+  journal-title: Journal of Econometrics
+  unstructured: 'Cleveland, W. S., Devlin, S. J. & Grosse, E. (1988). Regression by
+    local fitting: Methods, properties, and computational algorithms. Journal of Econometrics
+
+    37: 87–114.'
+  volume: '37'
+  year: '1988'
+- unstructured: Conte, S. D. & De Boor, C. (1980). Elementary Numerical Analysis.
+    McGraw Hill.
+- unstructured: 'Dasarathy, B. V. (1991). Nearest Neighbor Norms: NN Patern Classifaction
+    Techniques. IEEE Computer Society Press.'
+- author: B. Efron
+  doi: 10.1126/science.253.5018.390
+  first-page: '390'
+  journal-title: Science
+  unstructured: 'Efron, B. & Tibshirani, R. (1991). Statistical Data Analysis in the
+    Computer Age. Science
+
+    253: 390–395.'
+  volume: '253'
+  year: '1991'
+- doi: 10.1037/e471672008-001
+  unstructured: 'Fix, E. & Hodges, J. L. (1951). Discriminatory Analysis: Nonparametric
+    Discrimination: Consistency Properties. Project 21–49–004, Report Number 4, USAF
+    School of Aviation Medicine.'
+- author: D. Goldberg
+  unstructured: 'Goldberg, D. (1989). Genetic Algorithms in Search, Optimization and
+    Machine Learning. Reading, MA: Addison-Wesley.'
+  volume-title: Genetic Algorithms in Search, Optimization and Machine Learning
+  year: '1989'
+- doi: 10.1016/B978-1-55860-307-3.50024-1
+  unstructured: Gratch, J., Chien, S. & DeJong, G. (1993). Learning Search Control
+    Knowledge for Deep Space Network Scheduling. In Proceedings of the 10th International
+    Conference on Machine Learning, pp. 135–142. Morgan Kaufmann.
+- author: J. Gratch
+  series-title: Department of Computer Science Technical Report
+  unstructured: Gratch, J. (1994). An effective method for correlated selection problems.
+    Department of Computer Science Technical Report Num. 1893, University of Illinois
+    at Urbana-Champaign.
+  volume-title: An effective method for correlated selection problems
+  year: '1994'
+- unstructured: Greiner, R. & Jurisca, I. (1992). A statistical approach to solving
+    the EBL utility problem. In Proceedings of the Tenth International conference
+    on Artificial Intelligence, pp. 241–248. MIT Press.
+- unstructured: Hastie, T. J. & Tibshirani, R. J. (1990). Generalized additive models.
+    Chapman and Hall.
+- author: D. Haussler
+  doi: 10.1016/0890-5401(92)90010-D
+  first-page: '78'
+  journal-title: Information and Computation
+  unstructured: 'Haussler, D. (1992). Decision theoretic generalizations of the pac
+    model for neural net and other learning applications. Information and Computation
+
+    100: 78–150.'
+  volume: '100'
+  year: '1992'
+- author: W. Hoeffding
+  doi: 10.1080/01621459.1963.10500830
+  first-page: '13'
+  journal-title: Journal of the American Statistical Association
+  unstructured: 'Hoeffding, W. (1963). Probability inequalities for sums of bounded
+    random variables. Journal of the American Statistical Association
+
+    58: 13–30.'
+  volume: '58'
+  year: '1963'
+- doi: 10.1016/B978-1-55860-335-6.50023-4
+  unstructured: 'John, G. H., Kohavi, R. & Pfleger, K. (1994). Irrelevant features
+    and the Subset Selection Problem. In Machine Learning: Proceedings of the Eleventh
+    International Conference, pp. 121–129. Morgan Kaufmann.'
+- unstructured: Kaelbling, L. P. (1990). Learning in Embedded Systems. PhD. Thesis;
+    Technical Report No. TR–90–04, Stanford University, Department of Computer Science.
+- unstructured: 'Kreider, J. F. & Haberl, J. S. (1994). Predicting hourly building
+    energy usage: The great energy predictor shootout — Overview and discussion of
+    results. Transactions of the American Society of Heating, Refrigerating and Air-Conditioning
+    Engineers, 100, Part 2.'
+- author: D. G. Lowe
+  doi: 10.1162/neco.1995.7.1.72
+  first-page: '72'
+  journal-title: Neural Computation
+  unstructured: 'Lowe, D. G. (1995). Similarity metric learning for a variable-kernel
+    classifier. Neural Computation
+
+    7: 72–85.'
+  volume: '7'
+  year: '1995'
+- unstructured: 'Maron, O. & Moore, A. W. (1994). Hoeffding Races: Accelerating model
+    selection search for classification and function approximation. In Cowan, J. D.,
+    Tesauro, G. & Alspector, J. (eds.), Advances in Neural Information Processing
+    Systems 6. Morgan Kaufmann.'
+- unstructured: 'Maron, O. (1994). Hoeffding Races: Model Selection for MRI Classification.
+    Masters Thesis, Dept. of Electrical Engeineering and Computer Science, M.I.T.'
+- doi: 10.1007/978-1-4899-2939-6
+  unstructured: Miller, A. J. (1990). Subset Selection in Regression. Chapman and
+    Hall.
+- doi: 10.1016/B978-1-55860-335-6.50031-3
+  unstructured: 'Moore, A. W. & Lee, M. S. (1994). Efficient Algorithms for Minimizing
+    Cross Validation Error. In Machine Learning: Proceedings of the Eleventh International
+    Conference, pp. 190–198. Morgan Kaufmann.'
+- unstructured: Moore, A. W., Hill, D. J. & Johnson, M. P. (1992). An empirical investigation
+    of brute force to choose features, smoothers and function approximators. In Hanson,
+    S., Judd, S. & Petsche, T. (eds.), Computational Learning Theory and Natural Learning
+    Systems, Volume 3. MIT Press.
+- unstructured: Moore, A. W. (1992). Fast, robust adaptive control by learning only
+    forward models. In Moody, J. E., Hanson, S. J. & Lippman, R. P. (eds.), Advances
+    in Neural Information Processing Systems 4. Morgan Kaufmann.
+- unstructured: Murphy, P. M. (1996). UCI repository of machine learning databases.
+    For more information contact ml-repository@ics.uci.edu.
+- unstructured: Omohundro, S. (1993). Private communication.
+- author: W. H. Press
+  edition: second edition
+  unstructured: 'Press, W. H., Teukolsky, S. A., Vetterling, W. T. & Flannery, B.
+    P. (1992). Numerical Recipes in C: the art of scientific computing. New York:
+    Cambridge University Press, second edition.'
+  volume-title: 'Numerical Recipes in C: the art of scientific computing'
+  year: '1992'
+- unstructured: Rivest, R. L. & Yin, Y. (1993). Simulation Results for a new two-armed
+    bandit heuristic. Technical report, Laboratory for Computer Science, M.I.T.
+- doi: 10.1109/ROBOT.1993.292260
+  unstructured: Schaal, S. & Atkeson, C. G. (1993). Open loop stable control strategies
+    for robot juggling. In Proceedings of IEEE conference on Robotics and Automation.
+- unstructured: 'Schmitt, S. A. (1969). Measuring Uncertainty: An elementary introduction
+    to Bayesian Statistics. Addison-Wesley.'
+- doi: 10.1016/B978-1-55860-335-6.50043-X
+  unstructured: 'Skalak, D. B. (1994). Prototype and Feature Selection by Sampling
+    and Random Mutation Hill Climbing Algorithms. In Machine Learning: Proceedings
+    of the Eleventh International Conference, pp. 293–301. Morgan Kaufmann.'
+- author: S. M. Weiss
+  unstructured: 'Weiss, S. M. & Kulikowski, C. A. (1991). Computer systems that learn:
+    Classification and prediction methods from statistics, neural nets, machine learning,
+    and expert systems. San Mateo, CA: Morgan-Kaufmann.'
+  volume-title: 'Computer systems that learn: Classification and prediction methods
+    from statistics, neural nets, machine learning, and expert systems'
+  year: '1991'
+- doi: 10.2307/2332010
+  unstructured: 'Welch, B. L. (1937). The significance of the difference between two
+    means when the population variances are unequal. Biometrika
+
+    29.'
+- author: X Zhang
+  doi: 10.1016/0022-2836(92)90104-R
+  first-page: '1049'
+  journal-title: Journal of Molecular Biology
+  unstructured: 'Zhang, X, Mesirov, J. P. & Waltz, D. L. (1992). Hybrid system for
+    protein secondary structure prediction. Journal of Molecular Biology
+
+    225: 1049–1063.'
+  volume: '225'
+  year: '1992'
+doc_url: https://link.springer.com/content/pdf/10.1023/A:1006556606079.pdf
+doi: 10.1023/a:1006556606079
+files: []
+issue: 1-5
+journal: Artificial Intelligence Review
+language: en
+month: 2
+pages: 193--225
+papis_id: c669ed7dd2db7cc1db2b9cead5e9c01c
+publisher: Springer Science and Business Media LLC
+ref: maron-air1997a
+time-added: 2026-12-08-14:37:59
+title: 'The Racing Algorithm: Model Selection for Lazy Learners'
+type: article
+url: https://doi.org/10.1023/a:1006556606079
+volume: '11'
+year: 1997
