@@ -1,0 +1,22 @@
+author: Fusi, Nicolo and Sheth, Rishit and Elibol, Melih
+author_list:
+- family: Fusi
+  given: Nicolo
+- family: Sheth
+  given: Rishit
+- family: Elibol
+  given: Melih
+booktitle: Advances in Neural Information Processing Systems
+editor: S. Bengio and H. Wallach and H. Larochelle and K. Grauman and N. Cesa-Bianchi
+  and R. Garnett
+files: []
+pages: ''
+papis_id: 846e9c941d707ade86f260a9559b577b
+publisher: Curran Associates, Inc.
+ref: fusi-neurips2018a
+time-added: 2026-12-08-14:44:31
+title: Probabilistic Matrix Factorization for Automated Machine Learning
+type: inproceedings
+url: https://proceedings.neurips.cc/paper_files/paper/2018/file/b59a51a3c0bf9c5228fde841714f523a-Paper.pdf
+volume: '31'
+year: '2018'
