@@ -22,6 +22,11 @@ shipped in this repo under ``plugins/papis-pmlr`` and installed once with
 ``pip install -e plugins/papis-pmlr``. Without it, ``add``/``update`` refuse a
 PMLR URL rather than let Papis scrape a broken ``@article`` entry.
 
+A DOI is looked up at doi.org's registration-agency service first. Papis'
+``doi`` importer only knows Crossref, so a DataCite DOI (LIPIcs/Dagstuhl,
+Zenodo, ...) is routed to the ``datacite`` importer from
+``plugins/papis-datacite`` instead.
+
 ``add`` and ``update`` run the full synchronous pipeline:
 
     git pull --rebase -> refresh papis cache -> add/update metadata ->
@@ -47,12 +52,15 @@ from __future__ import annotations
 
 import argparse
 import datetime
+import json
 import os
 import re
 import shutil
 import subprocess
 import sys
 import tempfile
+import urllib.parse
+import urllib.request
 
 # --------------------------------------------------------------------------- #
 # Paths
@@ -322,6 +330,11 @@ def _fetch_into_library(key: str, identifier: str):
     responsible for validating the result and rolling back on failure.
     """
     importer, value = detect(identifier)
+    if importer == "doi" and doi_registration_agency(value) == "DataCite":
+        # Papis' `doi` importer only asks Crossref, which answers 404 for a
+        # DataCite DOI (LIPIcs/Dagstuhl, Zenodo, ...). Use the DataCite one.
+        importer = "datacite"
+        require_plugin("papis.importer", *_DATACITE_PLUGIN)
     before = set(os.listdir(LIBRARY))
     add_cmd = ["add", "--batch", "--no-download-files", "--set", "ref", key]
     if importer == "url":
@@ -377,26 +390,58 @@ def require_venue_plugin(identifier: str) -> None:
     where the plugin's entry point must be registered.
     """
     vp = venue_plugin_for(identifier)
-    if vp is None:
-        return
-    name, path = vp
+    if vp is not None:
+        require_plugin("papis.downloader", *vp)
+
+
+def require_plugin(namespace: str, name: str, path: str) -> None:
+    """Abort unless Papis has plugin ``name`` registered under ``namespace``.
+
+    The check runs in Papis' own interpreter (``papis exec``), where the
+    plugin's entry point must be registered.
+    """
     fd, probe = tempfile.mkstemp(prefix="groupbib-plugin-probe-", suffix=".py")
     with os.fdopen(fd, "w", encoding="utf-8") as fh:
         fh.write(
             f"import sys, papis.plugin as p\n"
             f"sys.exit(0 if {name!r} in "
-            f"p.get_plugin_names('papis.downloader') else 3)\n"
+            f"p.get_plugin_names({namespace!r}) else 3)\n"
         )
     try:
         r = papis("exec", probe, check=False, capture=True, quiet=True)
     finally:
         os.remove(probe)
     if r.returncode != 0:
+        kind = namespace.split(".", 1)[1]
         raise GroupbibError(
-            f"this URL needs the {name!r} Papis downloader, which is not "
+            f"this identifier needs the {name!r} Papis {kind}, which is not "
             f"installed in Papis' environment. Install it once with:\n"
             f"  pip install -e {path}"
         )
+
+
+# The importer for DOIs registered with DataCite rather than Crossref.
+_DATACITE_PLUGIN = ("datacite", "plugins/papis-datacite")
+DOI_RA_URL = "https://doi.org/ra/{doi}"
+
+
+def doi_registration_agency(doi: str):
+    """The agency that registered ``doi`` ("Crossref", "DataCite", ...).
+
+    Asks doi.org's registration-agency service. Returns None when that fails
+    (offline, unknown DOI), which keeps the plain Crossref route: no worse than
+    before this lookup existed.
+    """
+    url = DOI_RA_URL.format(doi=urllib.parse.quote(doi, safe="/"))
+    try:
+        with urllib.request.urlopen(url, timeout=15) as resp:
+            body = json.load(resp)
+    except (OSError, ValueError) as exc:
+        warn(f"could not look up the registration agency of {doi}: {exc}")
+        return None
+    if isinstance(body, list) and body and isinstance(body[0], dict):
+        return body[0].get("RA")
+    return None
 
 
 def has_metadata(key: str) -> bool:

@@ -22,6 +22,7 @@ dobib/
 ├── plugins/papis-pmlr/      # Papis downloader for PMLR (proceedings.mlr.press)
 ├── plugins/papis-jmlr/      # Papis downloader for JMLR (jmlr.org)
 ├── plugins/papis-openreview/ # Papis downloader for OpenReview (needs login)
+├── plugins/papis-datacite/  # Papis importer for DataCite DOIs (LIPIcs, Zenodo, …)
 └── README.md
 ```
 
@@ -44,6 +45,7 @@ pip install -e plugins/papis-pmlr             # PMLR: ICML, AISTATS, CoLT, …
 pip install -e plugins/papis-proceedings-cc   # NeurIPS & ICLR .cc proceedings
 pip install -e plugins/papis-jmlr             # JMLR (jmlr.org)
 pip install -e plugins/papis-openreview       # OpenReview (needs an account)
+pip install -e plugins/papis-datacite         # DataCite DOIs: LIPIcs/Dagstuhl, Zenodo, …
 ```
 
 `bin/groupbib` locates the repository from its own path, so it works from
@@ -261,6 +263,36 @@ update` (which is a clean re-fetch and discards manual edits).
 
 If a venue still imports with the wrong type, add its DOI prefix to
 `_CONFERENCE_DOI_RULES` in `config/config.py` and re-run `groupbib update`.
+
+### DataCite DOIs (LIPIcs / Dagstuhl, Zenodo, …)
+
+Not every DOI is a Crossref DOI. Each DOI belongs to one registration agency,
+and Papis' `doi` importer only asks Crossref, so a DOI registered with
+**DataCite** gets a Crossref 404 and `groupbib add` fails with "produced an
+empty entry". This affects every LIPIcs paper (`10.4230/LIPIcs.*`: CP, SAT,
+ICALP, STACS, SoCG, ITCS, …) and Zenodo and figshare records.
+
+`groupbib` therefore first asks `https://doi.org/ra/<doi>` which agency
+registered a DOI, and sends DataCite DOIs to the `datacite` importer in
+`plugins/papis-datacite`. That importer reads the DataCite REST API and builds
+the entry from the structured record: the real proceedings title as
+`booktitle`, LIPIcs as `series`, plus volume, pages and editors. Install it
+once (`pip install -e plugins/papis-datacite`); then a DataCite DOI is added
+like any other:
+
+```bash
+bin/groupbib add matricon-cp2021a https://doi.org/10.4230/LIPIcs.CP.2021.43
+```
+
+Without the plugin, `groupbib` stops and tells you to install it. arXiv DOIs
+(`10.48550/arXiv.*`) are DataCite DOIs too, but they keep going to the arXiv
+importer, which gives richer metadata. If the agency lookup itself fails (for
+example when you're offline), `groupbib` warns and falls back to Crossref, as
+it did before the lookup was added.
+
+DBLP would be another source for such papers, and Papis has a `dblp` importer,
+but `dblp.org` currently answers automated requests with a bot-verification
+page, so it returns nothing usable.
 
 Other commands:
 

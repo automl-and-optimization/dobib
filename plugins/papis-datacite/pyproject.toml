@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "papis-datacite"
+version = "0.1.0"
+description = "Papis importer for DOIs registered with DataCite (LIPIcs, Dagstuhl, Zenodo, ...)."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["papis"]
+
+# Papis discovers importers from installed `papis.importer` entry points (see
+# papis/plugin.py), so the package must be installed (e.g. `pip install -e .`)
+# for `papis add --from datacite <doi>` to work.
+[project.entry-points."papis.importer"]
+datacite = "papis_datacite:DataCiteImporter"
+
+[tool.setuptools]
+packages = ["papis_datacite"]
