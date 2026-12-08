@@ -1,0 +1,42 @@
+abstract: In many real world problems, we want to infer some property of an expensive
+  black-box function f, given a budget of T function evaluations. One example is budget
+  constrained global optimization of f, for which Bayesian optimization is a popular
+  method. Other properties of interest include local optima, level sets, integrals,
+  or graph-structured information induced by f. Often, we can find an algorithm A
+  to compute the desired property, but it may require far more than T queries to execute.
+  Given such an A, and a prior distribution over f, we refer to the problem of inferring
+  the output of A using T evaluations as Bayesian Algorithm Execution (BAX). To tackle
+  this problem, we present a procedure, InfoBAX, that sequentially chooses queries
+  that maximize mutual information with respect to the algorithm’s output. Applying
+  this to Dijkstra’s algorithm, for instance, we infer shortest paths in synthetic
+  and real-world graphs with black-box edge costs. Using evolution strategies, we
+  yield variants of Bayesian optimization that target local, rather than global, optima.
+  On these problems, InfoBAX uses up to 500 times fewer queries to f than required
+  by the original algorithm. Our method is closely connected to other Bayesian optimal
+  experimental design procedures such as entropy search methods and optimal sensor
+  placement using Gaussian processes.
+author: Neiswanger, Willie and Wang, Ke Alexander and Ermon, Stefano
+author_list:
+- family: Neiswanger
+  given: Willie
+- family: Wang
+  given: Ke Alexander
+- family: Ermon
+  given: Stefano
+booktitle: Proceedings of the 38th International Conference on Machine Learning
+editor: Meila, Marina and Zhang, Tong
+files: []
+month: 18--24 Jul
+pages: 8005--8015
+papis_id: 1ca5fc05eade9e93fe5b4712528e6e38
+pdf: http://proceedings.mlr.press/v139/neiswanger21a/neiswanger21a.pdf
+publisher: PMLR
+ref: neiswanger-icml2021a
+series: Proceedings of Machine Learning Research
+time-added: 2026-12-08-14:38:59
+title: 'Bayesian Algorithm Execution: Estimating Computable Properties of Black-box
+  Functions Using Mutual Information'
+type: inproceedings
+url: https://proceedings.mlr.press/v139/neiswanger21a.html
+volume: '139'
+year: '2021'
