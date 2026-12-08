@@ -1,0 +1,25 @@
+author: Papamakarios, George and Nalisnick, Eric and Rezende, Danilo Jimenez and Mohamed,
+  Shakir and Lakshminarayanan, Balaji
+author_list:
+- family: Papamakarios
+  given: George
+- family: Nalisnick
+  given: Eric
+- family: Rezende
+  given: Danilo Jimenez
+- family: Mohamed
+  given: Shakir
+- family: Lakshminarayanan
+  given: Balaji
+files: []
+journal: Journal of Machine Learning Research
+number: '57'
+pages: 1--64
+papis_id: d5f0ec1a80a19416058d8c58ca0f82e3
+ref: papamakarios-jmlr2021a
+time-added: 2026-12-08-14:48:56
+title: Normalizing Flows for Probabilistic Modeling and Inference
+type: article
+url: http://jmlr.org/papers/v22/19-1028.html
+volume: '22'
+year: '2021'
